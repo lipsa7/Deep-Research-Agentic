@@ -1,0 +1,10 @@
+streamlit
+tavily-python
+python-dotenv
+langgraph
+langchain
+sentence-transformers
+groq
+requests
+beautifulsoup4
+openai>=1.0.0
